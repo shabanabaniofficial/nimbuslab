@@ -153,7 +153,7 @@ Names only — never commit real values:
 
 - **Live Demo (Frontend):** `[PASTE VERCEL URL HERE]`
 - **Health Endpoint:** `[PASTE VERCEL URL HERE]/health`
-- **Public GitHub Repository:** `[PASTE GITHUB REPO URL HERE]`
+- **Public GitHub Repository:** https://github.com/shabanabaniofficial/nimbuslab
 - **Demo Video (2–3 min):** `[PASTE UNLISTED YOUTUBE / DRIVE LINK HERE]`
 
 ---
