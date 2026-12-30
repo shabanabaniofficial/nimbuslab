@@ -25,10 +25,14 @@ export interface OsImageSpec {
 export const SYSTEM_CONFIG = {
   /** Hackathon identity (overridable via environment variables) */
   APP_NAME: "NimbusLab",
+  STUDENT_NAME: "Shabana Bano",
+  CLASS_SECTION: "CSE - 34",
+  BRANCH: "CSE",
+  COURSE_DEGREE: "B.Tech",
   INSTITUTION: "ABES Engineering College, Ghaziabad",
   COURSE: "Fundamental Cloud Computing (25VA302)",
   PROBLEM_NUMBER: 1,
-  DEFAULT_ROLL_NO: "2300320100000",
+  DEFAULT_ROLL_NO: "2026b01030004",
 
   /** Physical datacenter pool parameters (Page 1 mandatory values) */
   PHYSICAL_HOSTS: 4,

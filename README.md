@@ -3,10 +3,13 @@
 ## 1. Project Overview
 
 - **Project Name:** NimbusLab
-- **Student Name:** `[YOUR FULL NAME]`
-- **University Roll Number:** `[YOUR ROLL NUMBER]`
-- **Section:** `[CSE 1 / CSE 2 / CSE 3 / CSE AIML / CSE DS]`
-- **Problem Chosen:** Problem 1 — NimbusLab (Fundamental Cloud Computing, 25VA302)
+- **Student Name:** Shabana Bano
+- **Admission / Roll Number:** `2026b01030004`
+- **Class / Section:** CSE - 34
+- **Branch:** CSE
+- **Course:** B.Tech (Fundamental Cloud Computing, 25VA302)
+- **College:** ABES Engineering College, Ghaziabad
+- **Problem Chosen:** Problem 1 — NimbusLab
 - **Summary (≤ 15 words):** Simulated IaaS console for lab VM placement, live migration, multi-tenancy, and event-log billing.
 
 ---
@@ -105,10 +108,10 @@ Names only — never commit real values:
 
 - `DATABASE_URL` — PostgreSQL connection string from Neon or Supabase (required on Vercel)
 - `SESSION_SECRET` — Long random string for HMAC-SHA256 signing of `HttpOnly` session cookies
-- `ROLL_NO` — University roll number returned by `GET /health`
+- `ROLL_NO` — Admission / roll number returned by `GET /health` (defaults to `2026b01030004`)
 - `PROBLEM_NUMBER` — Set to `1`
-- `STUDENT_NAME` — Student name metadata
-- `STUDENT_SECTION` — Student section metadata
+- `STUDENT_NAME` — `Shabana Bano`
+- `STUDENT_SECTION` — `CSE - 34`
 - `GIT_COMMIT_SHA` — Optional override (automatically populated from `VERCEL_GIT_COMMIT_SHA` on Vercel)
 - `HF_API_TOKEN` — Optional free Hugging Face API token for the AI VM advisor bonus
 - `ALLOW_LOCAL_FILE_DB` — Optional (`true` only for offline local testing without Postgres)
@@ -157,6 +160,6 @@ Names only — never commit real values:
 
 ## 8. Declaration
 
-I declare that this project is my own individual work completed for the ABES Cloud Hackathon 2026 (Fundamental Cloud Computing, 25VA302), and I can explain every file and make a live change during the viva evaluation.
+I, **Shabana Bano** (`2026b01030004`, B.Tech CSE — Class CSE - 34, ABES Engineering College, Ghaziabad), declare that this project is my own individual work completed for the ABES Cloud Hackathon 2026 (Fundamental Cloud Computing, 25VA302), and I can explain every file and make a live change during the viva evaluation.
 
 - **AI Tools Used:** Antigravity (AI coding assistant) used for scaffolding code structure, UI layout assistance, documentation, and presentation generation. All architecture decisions, parameters, API logic, and deployment verification were reviewed and understood by me.
