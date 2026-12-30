@@ -36,8 +36,21 @@ let pgInitialized = false;
 
 export type StorageMode = "postgres" | "local-file" | "unconfigured";
 
+function getDatabaseUrl(): string | undefined {
+  const candidates = [
+    process.env.DATABASE_URL,
+    process.env.POSTGRES_URL,
+    process.env.POSTGRES_PRISMA_URL,
+    process.env.NEON_DATABASE_URL,
+  ];
+  for (const val of candidates) {
+    if (val && val.trim().length > 0) return val.trim();
+  }
+  return undefined;
+}
+
 export function getStorageMode(): StorageMode {
-  if (process.env.DATABASE_URL && process.env.DATABASE_URL.trim().length > 0) {
+  if (getDatabaseUrl()) {
     return "postgres";
   }
   if (
@@ -51,7 +64,7 @@ export function getStorageMode(): StorageMode {
 
 function getPool(): Pool {
   if (!pgPool) {
-    const connStr = process.env.DATABASE_URL!.trim();
+    const connStr = getDatabaseUrl()!;
     const needsSsl =
       connStr.includes("neon.tech") ||
       connStr.includes("supabase.") ||
